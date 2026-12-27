@@ -11,7 +11,7 @@ int main() {
   CHECK(names(12, 31, b, sizeof b) > 0); CHECK_STR(b, "Melanija, Mingailė, Silvestras, Gedganta, Gedgantas, Gedgantė, Melanijus, Silva, Silvas, Silvestra, Silvija, Silvijus");
   CHECK(!first(1, 1, b, 5)); CHECK_STR(b, "");
   CHECK(names(1, 1, b, 11 + 0) == 1);
-  strcpy(b, "\xC4\x84\xC5\xBEuolas \xC5\xA0ar\xC5\xABn\xC4\x97, Jonas"); plain(b); CHECK_STR(b, "Azuolas Sarune, Jonas");
+  strcpy(b, "\xC4\x84\xC5\xBE" "uolas \xC5\xA0" "ar\xC5\xAB" "n\xC4\x97, Jonas"); plain(b); CHECK_STR(b, "Azuolas Sarune, Jonas");
   CHECK(names(1, 1, nullptr, 10) == 0);
   DONE;
 }
