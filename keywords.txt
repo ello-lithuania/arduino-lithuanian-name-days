@@ -1,0 +1,5 @@
+LithuanianNameDays	KEYWORD1
+names	KEYWORD2
+first	KEYWORD2
+count	KEYWORD2
+plain	KEYWORD2
